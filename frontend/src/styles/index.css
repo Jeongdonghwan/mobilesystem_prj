@@ -263,16 +263,6 @@ body {
 
 /* ===== 시안 B(크리에이팁풍)·C(이노블풍): 어두운 메인 =====
    ponytail: 헤더·푸터는 공용 컴포넌트를 선택자로 덮어 쓴다. 안이 확정되면 컴포넌트 클래스로 옮긴다. */
-html:not([data-theme="a"]) header {
-  background: rgba(5, 7, 13, 0.82);
-  box-shadow: none;
-}
-html:not([data-theme="a"]) header nav.hidden > a,
-html:not([data-theme="a"]) header nav.hidden > div > button,
-html:not([data-theme="a"]) header button.md\:hidden svg {
-  color: #fff;
-}
-html[data-theme="b"] header { background: rgba(5, 5, 5, 0.85); }
 html[data-theme="b"] footer { background: #050505; border-top: 1px solid rgba(255, 255, 255, 0.12); }
 html[data-theme="c"] footer { background: #05080f; }
 
@@ -300,5 +290,3 @@ html[data-theme="c"] .c-form .btn-primary {
 }
 .c-rail { scrollbar-width: none; }
 .c-rail::-webkit-scrollbar { display: none; }
-html[data-theme="b"] body { background: #050505; }
-html[data-theme="c"] body { background: #070b14; }
