@@ -1,0 +1,1 @@
+import{s,j as i}from"./index-lX8UNEIU.js";import{S as o}from"./ServiceDetail-DbNGkkme.js";import"./useSEO-CT-dioZ2.js";function p(){const e=s.find(r=>r.id==="homepage");return i.jsx(o,{service:e})}export{p as default};

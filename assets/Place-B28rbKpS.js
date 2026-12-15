@@ -1,0 +1,1 @@
+import{s,j as i}from"./index-lX8UNEIU.js";import{S as t}from"./ServiceDetail-DbNGkkme.js";import"./useSEO-CT-dioZ2.js";function m(){const e=s.find(r=>r.id==="place");return i.jsx(t,{service:e})}export{m as default};

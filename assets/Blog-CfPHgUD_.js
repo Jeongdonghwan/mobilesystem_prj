@@ -1,0 +1,1 @@
+import{s as e,j as i}from"./index-lX8UNEIU.js";import{S as o}from"./ServiceDetail-DbNGkkme.js";import"./useSEO-CT-dioZ2.js";function n(){const r=e.find(s=>s.id==="blog");return i.jsx(o,{service:r})}export{n as default};

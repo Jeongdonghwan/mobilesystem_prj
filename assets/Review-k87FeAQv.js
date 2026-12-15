@@ -1,0 +1,1 @@
+import{s as r,j as s}from"./index-lX8UNEIU.js";import{S as t}from"./ServiceDetail-DbNGkkme.js";import"./useSEO-CT-dioZ2.js";function n(){const e=r.find(i=>i.id==="review");return s.jsx(t,{service:e})}export{n as default};

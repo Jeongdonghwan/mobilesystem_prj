@@ -1,0 +1,1 @@
+import{s as r,j as s}from"./index-lX8UNEIU.js";import{S as i}from"./ServiceDetail-DbNGkkme.js";import"./useSEO-CT-dioZ2.js";function m(){const e=r.find(t=>t.id==="youtube");return s.jsx(i,{service:e})}export{m as default};

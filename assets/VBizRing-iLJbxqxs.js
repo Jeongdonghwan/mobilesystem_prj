@@ -1,0 +1,1 @@
+import{s,j as e}from"./index-lX8UNEIU.js";import{S as t}from"./ServiceDetail-DbNGkkme.js";import"./useSEO-CT-dioZ2.js";function m(){const i=s.find(r=>r.id==="vbizring");return e.jsx(t,{service:i})}export{m as default};

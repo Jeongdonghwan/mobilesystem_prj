@@ -1,0 +1,1 @@
+import{s as t,j as e}from"./index-lX8UNEIU.js";import{S as i}from"./ServiceDetail-DbNGkkme.js";import"./useSEO-CT-dioZ2.js";function n(){const r=t.find(s=>s.id==="smartstore");return e.jsx(i,{service:r})}export{n as default};

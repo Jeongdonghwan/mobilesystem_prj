@@ -1,0 +1,1 @@
+import{s as t,j as i}from"./index-lX8UNEIU.js";import{S as e}from"./ServiceDetail-DbNGkkme.js";import"./useSEO-CT-dioZ2.js";function n(){const r=t.find(s=>s.id==="instagram");return i.jsx(e,{service:r})}export{n as default};
